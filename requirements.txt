@@ -1,0 +1,13 @@
+streamlit>=1.30.0
+openai>=1.12.0
+langchain>=0.1.0
+langchain-openai>=0.0.5
+langchain-community>=0.0.10
+chromadb>=0.4.22
+pymupdf>=1.23.0
+tiktoken>=0.5.2
+python-dotenv>=1.0.0
+faiss-cpu>=1.7.4
+sentence-transformers>=2.3.0
+pydantic>=2.5.0
+numpy>=1.24.0
