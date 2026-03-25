@@ -330,3 +330,34 @@ We test the clone on 50+ curated questions across all research areas:
 [![Star History](https://api.star-history.com/svg?repos=mlnjsh/ask-my-ai-clone&type=Date)](https://star-history.com/#mlnjsh/ask-my-ai-clone&Date)
 
 </div>
+
+
+---
+
+## Contributors & Domain Experts
+
+<table>
+  <tr>
+    <td align="center">
+      <a href="https://github.com/mlnjsh">
+        <img src="https://github.com/mlnjsh.png" width="80px;" alt="Milan Amrut Joshi"/><br />
+        <sub><b>Milan Amrut Joshi</b></sub>
+      </a><br />
+      <sub>Project Author</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/langchain-ai">
+        <img src="https://github.com/langchain-ai.png" width="80px;" alt="LangChain"/><br />
+        <sub><b>LangChain</b></sub>
+      </a><br />
+      <sub>RAG & LLM application framework</sub>
+    </td>
+    <td align="center">
+      <a href="https://github.com/run-llama">
+        <img src="https://github.com/run-llama.png" width="80px;" alt="LlamaIndex"/><br />
+        <sub><b>LlamaIndex</b></sub>
+      </a><br />
+      <sub>Data framework for LLM applications</sub>
+    </td>
+  </tr>
+</table>
